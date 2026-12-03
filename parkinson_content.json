@@ -968,18 +968,6 @@
             "navDescription": "",
             "steps": [
               {
-                "label": "BROWSE software",
-                "description": "tool to assess occupational exposure",
-                "id": "",
-                "type": "tool"
-              },
-              {
-                "label": "BROWSE scientific publication",
-                "description": "scientific publication describing BROWSE tool",
-                "id": "",
-                "type": "tool"
-              },
-              {
                 "label": "Environmental air concentration dataset",
                 "description": "",
                 "id": "",

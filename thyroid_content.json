@@ -516,7 +516,7 @@
             {
               "label": "inTESTine™ model",
               "description": "Absorption over human gut tissue",
-              "id": "",
+              "id": "intestine",
               "type": "tool"
             },
             {
